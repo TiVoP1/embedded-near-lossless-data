@@ -33,4 +33,5 @@ CC BY 4.0 (see `LICENSE`).
 ## Citation
 
 T. Płonka, "Learned Embedded Near-Lossless Image Coding with Multiple Error Bounds over Frozen Codecs," submitted for
-publication, 2026. Data: https://github.com/TiVoP1/embedded-near-lossless-data
+publication, 2026. Data: https://doi.org/10.5281/zenodo.24832276 (version v1.0; all versions:
+https://doi.org/10.5281/zenodo.24832275).
