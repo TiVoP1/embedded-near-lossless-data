@@ -1,0 +1,34 @@
+{
+ "what": "P06 S9 (plan docs/research/p06-plan-2026-10-11.md 6.3, integer gates): the integer stage route of the M5 context ladder p06-m5-ctx against its float route, real bytes per stage, Kodak-24, exact support; the CPU decode legs of the same streams in fresh processes; the G1S check of the same model",
+ "date": "2026-10-12 23:11 .. 2026-10-13 00:47",
+ "commit": "3c16718 (branch p06-ctx)",
+ "ladder_ckpt": "~/g1-runs/p06-m5-ctx/ckpt_best.pt (EXP-011 item 25, wave 1, M5 with context at tau 2, 0)",
+ "int_model": "~/g1-runs/p06-m5-ctx/intnet_ptq16.pt, fingerprint 1da1aee5, pixellite-intnet-v2; python -m pixellite.g1.intnet --ckpt <ckpt> --out <int> --threads 4 (calibration on the checkpoint's taus 67,22,7,2,0; 100 DIV2K-valid crops; 5.5 min CPU)",
+ "base": "ours:elic l0180 (float), x_tilde decoded on the GPU once and stored (x.npy, xt.npy); both routes code over it",
+ "files": {
+  "p06_int_price_m5_kodak.csv": "scripts/g1/int_route_price.py --phase encode --device cuda --threads 4 --images all --supports exact (the GPU float64 leg: integer GEMM in float64 on the RTX 3090, next to a training job); one row per (image, route, stage): stage bytes and bpp, ctx = stage flag 0x04",
+  "p06_int_price_m5_kodak.md": "--phase report: per stage float vs integer bytes, price %, per image min / median / max",
+  "p06_int_xproc_m5_kodak_cpu_t1.csv": "--phase decode --device cpu --threads 1 --routes int --images kodim01.png kodim02.png: the GPU-encoded integer streams decoded on the CPU in a fresh process; tables_equal / x_hat_equal against the encoder (blake2s of every int16 table, of x_hat)",
+  "p06_int_xproc_m5_kodak_cpu_t3.csv": "the same at 3 threads",
+  "p06_g1s_check_m5.json": "scripts/g1/recon/p06_g1s_check.py: G1S over the trained ELIC l0180 base, kodim23 centre crop 128, g* = 3, 4 threads, float and integer route",
+  "p06_int_price_m5_kodak.run.json": "the run configuration (ladder, routes, supports, images)"
+ },
+ "results": {
+  "price_per_stage_pct": {
+   "67": 0.0,
+   "22": 0.0,
+   "7": 0.101,
+   "2 (context)": 0.016,
+   "0 (context)": 0.016,
+   "all certified stages": 0.017
+  },
+  "price_context_stages_per_image_pct": {
+   "tau2": "-0.009 .. +0.041",
+   "tau0": "+0.011 .. +0.022"
+  },
+  "gate": "integer price <= 0.1 % per context rung: met (+0.016 % both)",
+  "xproc": "kodim01, kodim02, every stage: tables and reconstructions of the GPU encoder reproduced by fresh CPU decoders at 1 and 3 threads (0 problems), linf <= tau",
+  "g1s": "both routes: round trip ok, 12 truncations ok, flipped bytes 80 / 81 detected and 8 / 7 without effect (0 wrong certified images), a reader with KNOWN_FLAGS 0x07 refuses (0x0b / 0x0f), a header re-packed without FLAG_CTX is invalid at the first context stage, the control model's decoder refuses"
+ },
+ "superseded": "an earlier integer model (fingerprint 5a0897ba, inj folded into head layer 0) priced +0.54 % (tau 2) and +1.79 % (tau 0) on kodim01 against this float route: the float model injects after layer 0's ReLU (model.ContextBranch); fixed in 3c16718, that model and its partial run were discarded (~/g1-runs/p06-int/*_fused_wrong)"
+}

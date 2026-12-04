@@ -1,0 +1,51 @@
+{
+ "csv": "ladder_structure_summary_kodak_mbt.csv",
+ "script": "scripts/g1/recon/ladder_structure.py",
+ "commit": "5038130f20ac969daad22b6504edc3dc0b0ce36c",
+ "versions": {
+  "python": "3.12.14",
+  "torch": "2.13.0+cu126",
+  "numpy": "2.5.2",
+  "compressai": "1.2.6",
+  "torchac": "?",
+  "pandas": "3.0.5",
+  "PIL": "12.3.0"
+ },
+ "command": "python scripts/g1/recon/ladder_structure.py summary --rows benchmarks/results/g1/recon/ladder_structure_kodak_mbt.csv,benchmarks/results/g1/recon/ladder_structure_kodak_mbt_M5.csv --fixed benchmarks/results/g1/recon/ladder_structure_fixedpmf_kodak_mbt.csv,benchmarks/results/g1/recon/ladder_structure_fixedpmf_kodak_mbt_M5.csv --out benchmarks/results/g1/recon/ladder_structure_summary_kodak_mbt.csv",
+ "torch_threads": 4,
+ "env": {
+  "CUDA_VISIBLE_DEVICES": "",
+  "OMP_NUM_THREADS": "4",
+  "MKL_NUM_THREADS": "4"
+ },
+ "rows": "benchmarks/results/g1/recon/ladder_structure_kodak_mbt.csv,benchmarks/results/g1/recon/ladder_structure_kodak_mbt_M5.csv",
+ "fixed": "benchmarks/results/g1/recon/ladder_structure_fixedpmf_kodak_mbt.csv,benchmarks/results/g1/recon/ladder_structure_fixedpmf_kodak_mbt_M5.csv",
+ "first": 0,
+ "images": [
+  "kodim01.png",
+  "kodim02.png",
+  "kodim03.png",
+  "kodim04.png",
+  "kodim05.png",
+  "kodim06.png",
+  "kodim07.png",
+  "kodim08.png",
+  "kodim09.png",
+  "kodim10.png",
+  "kodim11.png",
+  "kodim12.png",
+  "kodim13.png",
+  "kodim14.png",
+  "kodim15.png",
+  "kodim16.png",
+  "kodim17.png",
+  "kodim18.png",
+  "kodim19.png",
+  "kodim20.png",
+  "kodim21.png",
+  "kodim22.png",
+  "kodim23.png",
+  "kodim24.png"
+ ],
+ "made": "2026-09-25T13:15:50"
+}

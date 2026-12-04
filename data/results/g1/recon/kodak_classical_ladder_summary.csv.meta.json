@@ -1,0 +1,31 @@
+{
+ "script": "scripts/g1/recon/summarize_classical_ladder.py",
+ "command": "python scripts/g1/recon/summarize_classical_ladder.py --dataset kodak",
+ "commit": "a8cc8952c6aa9f36083cf0d5cadf0d092fa6a48a",
+ "date": "2026-09-24T21:42:13",
+ "versions": {
+  "pandas": "3.0.5",
+  "numpy": "2.5.2"
+ },
+ "inputs": [
+  "benchmarks/results/g1/kodak_exact_support_real_mbt2018-mean_q4.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_HELDOUT_cheng2020-anchor.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_HELDOUT_jxl.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_HELDOUT_vtm.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_avif-s2.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_mbt2018-mean.csv",
+  "benchmarks/results/g1/kodak_layer_v2_HELDOUT_cheng2020-anchor.csv",
+  "benchmarks/results/g1/kodak_layer_v2_HELDOUT_jxl.csv",
+  "benchmarks/results/g1/kodak_layer_v2_HELDOUT_vtm.csv",
+  "benchmarks/results/g1/kodak_layer_v2_avif-s2.csv",
+  "benchmarks/results/g1/kodak_layer_v2_mbt2018-mean.csv",
+  "benchmarks/results/g1/kodak_lossless_ref.csv",
+  "benchmarks/results/g1/recon/kodak_classical_ladder_avif-s2.csv",
+  "benchmarks/results/g1/recon/kodak_classical_ladder_cheng2020-anchor.csv",
+  "benchmarks/results/g1/recon/kodak_classical_ladder_jxl.csv",
+  "benchmarks/results/g1/recon/kodak_classical_ladder_mbt2018-mean.csv",
+  "benchmarks/results/g1/recon/kodak_classical_ladder_vtm.csv",
+  "benchmarks/results/g1/recon/kodak_simulcast_jls.csv"
+ ],
+ "bootstrap": "paired over images, 2000, seed 0"
+}

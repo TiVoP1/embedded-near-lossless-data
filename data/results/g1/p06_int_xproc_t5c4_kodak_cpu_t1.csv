@@ -1,0 +1,11 @@
+image,route,support,k,tau,threads,tables_equal,x_hat_equal,linf,dec_s,error
+kodim01.png,int,exact,1,40,1,1,1,19,158.97,
+kodim01.png,int,exact,2,13,1,1,1,13,157.60,
+kodim01.png,int,exact,3,4,1,1,1,4,179.57,
+kodim01.png,int,exact,4,1,1,1,1,1,181.15,
+kodim01.png,int,exact,5,0,1,1,1,0,179.11,
+kodim02.png,int,exact,1,40,1,1,1,17,156.46,
+kodim02.png,int,exact,2,13,1,1,1,13,159.79,
+kodim02.png,int,exact,3,4,1,1,1,4,181.96,
+kodim02.png,int,exact,4,1,1,1,1,1,180.71,
+kodim02.png,int,exact,5,0,1,1,1,0,179.30,

@@ -1,0 +1,34 @@
+[
+ {
+  "base_ckpt": "~/g1-runs/elic-l0180/ckpt_00200000.pt",
+  "base_step": 200000,
+  "base_weights": "8059d62f",
+  "ladder_ckpt": "~/g1-runs/p06-t5-c4-ctx4/ckpt_best.pt",
+  "ladder_weights": "e2e14602",
+  "int_model": "~/g1-runs/p06-int-t5c4/intnet_ptq16.pt",
+  "int_base": "~/g1-runs/elic-l0180/ckpt_00200000.int.pt",
+  "model_id": "a9cacaf5",
+  "taus": [
+   40,
+   13,
+   4,
+   1,
+   0
+  ],
+  "route": "int",
+  "support": "exact",
+  "g_star": "5",
+  "images": 24,
+  "hash": true,
+  "perceptual": false,
+  "threads": 4,
+  "platform": "cuda-NVIDIA_GeForce_RTX_3090",
+  "torch": "2.13.0+cu126",
+  "commit": "c07005c8c8dacbb6ba82d03cdf33cf68241335eb",
+  "time": "2026-10-24 06:13:14",
+  "rows_added": 384,
+  "sets_ok": 24,
+  "sets_failed": 0,
+  "complete": true
+ }
+]

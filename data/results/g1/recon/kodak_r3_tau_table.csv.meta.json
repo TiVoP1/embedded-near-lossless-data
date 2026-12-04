@@ -1,0 +1,98 @@
+{
+ "script": "scripts/g1/recon/summarize_standards.py",
+ "commit": "9f7dceee5aaf9f06c11ec2fb168ec4b5908c2497",
+ "date": "2026-09-24T19:45:47.635364",
+ "command": "scripts/g1/recon/summarize_standards.py",
+ "inputs": [
+  "benchmarks/results/g1/recon/kodak_classical_ll_nl.csv",
+  "benchmarks/results/g1/recon/kodak_j2k53_layers.csv",
+  "benchmarks/results/g1/recon/kodak_jxl_progressive.csv",
+  "benchmarks/results/g1/kodak_elic_prefix_l0483_200k.csv",
+  "benchmarks/results/g1/kodak_ladder_multi_*.csv",
+  "benchmarks/results/g1/kodak_exact_support_ideal_*.csv"
+ ],
+ "python": "3.12.0",
+ "note": "tau=255: preview only; tau=-1: storage of a simulcast. Kodak-24 means of per-image bpp. Two-file rows = per-image sum of the two files.",
+ "input_meta": {
+  "benchmarks/results/g1/recon/kodak_classical_ll_nl.csv": {
+   "script": "scripts/g1/recon/classical_ll_nl.py",
+   "date": "2026-09-24T18:50:29.081910",
+   "commit": "9f7dceee5aaf9f06c11ec2fb168ec4b5908c2497",
+   "command": "scripts/g1/recon/classical_ll_nl.py --images data/kodak --out benchmarks/results/g1/recon/kodak_classical_ll_nl.csv",
+   "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]",
+   "imagecodecs": "2026.8.16",
+   "charls": "2.4.4 (imagecodecs build)",
+   "pillow": "12.3.0",
+   "numpy": "2.5.2",
+   "wall_s": 149.3,
+   "args": {
+    "images": "data/kodak",
+    "out": "benchmarks/results/g1/recon/kodak_classical_ll_nl.csv",
+    "threads": 4,
+    "limit": 0
+   }
+  },
+  "benchmarks/results/g1/recon/kodak_j2k53_layers.csv": {
+   "script": "scripts/g1/recon/j2k_layers.py",
+   "commit": "9f7dceee5aaf9f06c11ec2fb168ec4b5908c2497",
+   "date": "2026-09-24T18:38:10.887500",
+   "command": "scripts/g1/recon/j2k_layers.py --images data/kodak --preview-csv benchmarks/results/g1/kodak_elic_prefix_l0483_200k.csv --out benchmarks/results/g1/recon/kodak_j2k53_layers.csv",
+   "python": "3.12.14",
+   "openjpeg": "It has been compiled against openjp2 library v2.5.4.",
+   "openjpeg_bin": "~/tools/openjpeg-2.5.4/bin",
+   "openjpeg_version": "2.5.4",
+   "args": {
+    "images": "data/kodak",
+    "preview_csv": "benchmarks/results/g1/kodak_elic_prefix_l0483_200k.csv",
+    "out": "benchmarks/results/g1/recon/kodak_j2k53_layers.csv",
+    "hi_layers": 28,
+    "resolutions": 6,
+    "perceptual": false,
+    "threads": 4,
+    "limit": 0,
+    "resume": false
+   },
+   "numpy": "2.5.2",
+   "wall_s": 240.4,
+   "notes": "bytes = full size of the decodable prefix codestream incl. main header, SOT/SOD, EOC; PLT excluded",
+   "torch": "2.13.0+cu126"
+  },
+  "benchmarks/results/g1/recon/kodak_jxl_progressive.csv": {
+   "script": "scripts/g1/recon/jxl_progressive.py",
+   "date": "2026-09-24T18:47:58.469989",
+   "commit": "9f7dceee5aaf9f06c11ec2fb168ec4b5908c2497",
+   "command": "scripts/g1/recon/jxl_progressive.py --images data/kodak --preview-csv benchmarks/results/g1/kodak_elic_prefix_l0483_200k.csv --out benchmarks/results/g1/recon/kodak_jxl_progressive.csv",
+   "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]",
+   "djxl": "djxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]",
+   "configs": {
+    "jxl-e7-p": [
+     "-e",
+     "7",
+     "-p"
+    ],
+    "jxl-e7-R1-C6": [
+     "-e",
+     "7",
+     "-R",
+     "1",
+     "-C",
+     "6"
+    ]
+   },
+   "args": {
+    "images": "data/kodak",
+    "preview_csv": "benchmarks/results/g1/kodak_elic_prefix_l0483_200k.csv",
+    "out": "benchmarks/results/g1/recon/kodak_jxl_progressive.csv",
+    "configs": "jxl-e7-p,jxl-e7-R1-C6",
+    "grid": 40,
+    "bisect_step": 256,
+    "perceptual": false,
+    "threads": 4,
+    "limit": 0
+   },
+   "numpy": "2.5.2",
+   "torch": "2.13.0+cu126",
+   "wall_s": 489.2
+  }
+ }
+}

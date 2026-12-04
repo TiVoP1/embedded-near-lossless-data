@@ -1,0 +1,7 @@
+# LF on every platform: the reproduction check compares files byte for byte and the shell scripts run in bash
+* text=auto eol=lf
+# result CSVs are stored exactly as the project repository holds them (some were written with CRLF line ends)
+*.csv -text
+*.png binary
+*.pdf binary
+*.pt binary

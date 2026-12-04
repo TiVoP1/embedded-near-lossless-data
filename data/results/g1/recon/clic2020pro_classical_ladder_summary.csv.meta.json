@@ -1,0 +1,20 @@
+{
+ "script": "scripts/g1/recon/summarize_classical_ladder.py",
+ "command": "python scripts/g1/recon/summarize_classical_ladder.py --dataset clic2020pro --tags mbt2018-mean,avif-s2",
+ "commit": "128b503fced1d243738058739751df0e99cb51a1",
+ "date": "2026-09-25T07:46:24",
+ "versions": {
+  "pandas": "3.0.5",
+  "numpy": "2.5.2"
+ },
+ "inputs": [
+  "benchmarks/results/g1/clic_ladder_multi_avif-s2.csv",
+  "benchmarks/results/g1/clic_ladder_multi_mbt2018-mean.csv",
+  "benchmarks/results/g1/clic_layer_v2_avif-s2.csv",
+  "benchmarks/results/g1/clic_layer_v2_mbt2018-mean.csv",
+  "benchmarks/results/g1/recon/clic2020pro_classical_ladder_avif-s2.csv",
+  "benchmarks/results/g1/recon/clic2020pro_classical_ladder_mbt2018-mean.csv",
+  "benchmarks/results/g1/recon/clic_simulcast_jls.csv"
+ ],
+ "bootstrap": "paired over images, 2000, seed 0"
+}

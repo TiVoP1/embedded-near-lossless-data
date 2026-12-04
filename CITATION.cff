@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the article (preferred-citation)."
+title: "Learned Embedded Near-Lossless Image Coding with Multiple Error Bounds over Frozen Codecs: data"
+type: dataset
+authors:
+  - family-names: Płonka
+    given-names: Tomasz
+    orcid: "https://orcid.org/0009-0009-1029-8828"
+    affiliation: Faculty of Electrical Engineering, Warsaw University of Technology
+    email: tom@szplonka.pl
+license: CC-BY-4.0
+repository: "https://github.com/TiVoP1/embedded-near-lossless-data"
+date-released: 2026-12-04
+abstract: "Per-image results behind the tables of the article: the rate of every prefix of embedded near-lossless streams over frozen image codecs, with the maximum per-pixel error measured after decoding each prefix, and the reference coders (DLPR, JPEG-LS NEAR, JPEG 2000, JPEG XL) on Kodak and CLIC 2020 Professional."
+keywords:
+  - near-lossless image compression
+  - embedded bitstream
+  - progressive coding
+  - l-infinity bound
+  - learned image compression
+preferred-citation:
+  type: article
+  title: "Learned Embedded Near-Lossless Image Coding with Multiple Error Bounds over Frozen Codecs"
+  authors:
+    - family-names: Płonka
+      given-names: Tomasz
+      orcid: "https://orcid.org/0009-0009-1029-8828"
+      affiliation: Faculty of Electrical Engineering, Warsaw University of Technology
+  status: submitted
+  year: 2026

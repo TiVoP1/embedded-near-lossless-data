@@ -1,0 +1,56 @@
+{
+ "legs": [
+  {
+   "leg": "m2-cpu-t3",
+   "mode": "g1s",
+   "threads": 3,
+   "env": {},
+   "env_label": "default",
+   "aten_capability": "AVX512",
+   "platform": "cpu-wsl-avx512-t3",
+   "streams": "~/g1-runs/streams/kodak-intbase-int-t5c4-l0180-cuda",
+   "only": "kodim01,kodim05,kodim13,kodim23",
+   "base_ckpt": "~/g1-runs/elic-l0180/ckpt_00200000.pt",
+   "ladder_ckpt": "~/g1-runs/p06-t5-c4-ctx4/ckpt_best.pt",
+   "int_model": "~/g1-runs/p06-int-t5c4/intnet_ptq16.pt",
+   "base_codec": null,
+   "commit": "04c62deeaea1a9d7e1eeb5f6217256ebdf4f2f7f",
+   "start": "2026-10-24 08:36:43",
+   "int_base": "~/g1-runs/elic-l0180/ckpt_00200000.int.pt",
+   "n_streams": 4,
+   "rows": 64,
+   "skipped": 0,
+   "wall_s": 2555.1,
+   "end": "2026-10-24 09:19:18"
+  }
+ ],
+ "cpu": "Intel(R) Core(TM) i9-10980XE CPU @ 3.00GHz",
+ "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "torch": "2.13.0+cu126",
+ "python": "3.12.14",
+ "mkl": "Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications",
+ "onednn": "Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)",
+ "compressai": "1.2.6",
+ "summary": [
+  {
+   "leg": "m2-cpu-t3",
+   "family": "g1s-intbase-int",
+   "threads": "3",
+   "env": "default",
+   "platform": "cpu-wsl-avx512-t3",
+   "streams": 4,
+   "streams_bitexact": 4,
+   "lossy_bitexact": 44,
+   "lossy": 44,
+   "stage_bitexact": 20,
+   "stages": 20,
+   "checked": 24,
+   "detected": 0,
+   "silent_divergent": 0,
+   "silent_violations": 0,
+   "refused_violations": 0,
+   "max_linf_over": 0,
+   "t_stream_mean": 514.746
+  }
+ ]
+}

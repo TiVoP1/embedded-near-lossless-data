@@ -1,0 +1,107 @@
+{
+ "script": "scripts/g1/recon/classical_ladder.py",
+ "csv": "clic_simulcast_jls.csv",
+ "taus": [
+  32,
+  16,
+  8,
+  4,
+  2,
+  0
+ ],
+ "runs": [
+  {
+   "command": "python scripts/g1/recon/classical_ladder.py --images data/clic2020pro --dataset clic2020pro --sim-only --out benchmarks/results/g1/recon/clic_simulcast_jls.csv",
+   "commit": "9f7dceee5aaf9f06c11ec2fb168ec4b5908c2497",
+   "scripts_dirty": true,
+   "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "pyjpegls": "1.5.1",
+    "charls_via": "pyjpegls wheel",
+    "imagecodecs": "2026.8.16",
+    "libjxl_imagecodecs": "libjxl-0.12.0",
+    "torch": "2.13.0+cu126",
+    "compressai": "1.2.6",
+    "torch_threads": 4,
+    "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]"
+   },
+   "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "4"
+   },
+   "start": "2026-09-24T18:39:30",
+   "end": "2026-09-24T18:42:31",
+   "wall_s": 181.0,
+   "rows_written": 246,
+   "images": 41,
+   "variants": [
+    "sim-jls"
+   ],
+   "base_codec": "",
+   "params": ""
+  },
+  {
+   "command": "python scripts/g1/recon/classical_ladder.py --images data/clic2020pro --dataset clic2020pro --sim-only --out benchmarks/results/g1/recon/clic_simulcast_jls.csv",
+   "commit": "a8cc8952c6aa9f36083cf0d5cadf0d092fa6a48a",
+   "scripts_dirty": true,
+   "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "pyjpegls": "1.5.1",
+    "charls_via": "pyjpegls wheel",
+    "imagecodecs": "2026.8.16",
+    "libjxl_imagecodecs": "libjxl-0.12.0",
+    "torch": "2.13.0+cu126",
+    "compressai": "1.2.6",
+    "torch_threads": 4,
+    "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]"
+   },
+   "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "4"
+   },
+   "start": "2026-09-24T20:27:16",
+   "end": "2026-09-24T20:27:24",
+   "wall_s": 7.9,
+   "rows_written": 0,
+   "images": 41,
+   "variants": [
+    "sim-jls"
+   ],
+   "base_codec": "",
+   "params": ""
+  },
+  {
+   "command": "python scripts/g1/recon/classical_ladder.py --images data/clic2020pro --dataset clic2020pro --sim-only --out benchmarks/results/g1/recon/clic_simulcast_jls.csv",
+   "commit": "25fd62f0f8055a5fd55562fc0d3fd3d93979acf7",
+   "scripts_dirty": true,
+   "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "pyjpegls": "1.5.1",
+    "charls_via": "pyjpegls wheel",
+    "imagecodecs": "2026.8.16",
+    "libjxl_imagecodecs": "libjxl-0.12.0",
+    "torch": "2.13.0+cu126",
+    "compressai": "1.2.6",
+    "torch_threads": 4,
+    "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]"
+   },
+   "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "4"
+   },
+   "start": "2026-09-25T06:52:00",
+   "end": "2026-09-25T06:52:07",
+   "wall_s": 7.1,
+   "rows_written": 0,
+   "images": 41,
+   "variants": [
+    "sim-jls"
+   ],
+   "base_codec": "",
+   "params": ""
+  }
+ ]
+}

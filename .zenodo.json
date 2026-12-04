@@ -1,0 +1,23 @@
+{
+  "title": "Learned Embedded Near-Lossless Image Coding with Multiple Error Bounds over Frozen Codecs: data",
+  "upload_type": "dataset",
+  "description": "Per-image results behind the tables of the article: the rate of every prefix of embedded near-lossless streams over frozen image codecs, with the maximum per-pixel error measured after decoding each prefix, and the reference coders (DLPR, JPEG-LS NEAR, JPEG 2000, JPEG XL) on Kodak and CLIC 2020 Professional.",
+  "creators": [
+    {
+      "name": "Płonka, Tomasz",
+      "affiliation": "Faculty of Electrical Engineering, Warsaw University of Technology",
+      "orcid": "0009-0009-1029-8828"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "near-lossless image compression",
+    "embedded bitstream",
+    "progressive coding",
+    "l-infinity bound",
+    "learned image compression"
+  ],
+  "notes": "The article DOI is added on publication."
+}

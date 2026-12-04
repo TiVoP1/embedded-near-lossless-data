@@ -1,0 +1,55 @@
+{
+ "script": "scripts/g1/recon/classical_ladder.py",
+ "csv": "kodak_classical_ladder_t5_mbt2018-mean.csv",
+ "taus": [
+  40,
+  13,
+  4,
+  1,
+  0
+ ],
+ "runs": [
+  {
+   "command": "python scripts/g1/recon/classical_ladder.py --images data/kodak --dataset kodak --base-codec compressai:mbt2018-mean:mse --params 2,4,6,8 --variants mjls,best --out benchmarks/results/g1/recon/kodak_classical_ladder_t5_mbt2018-mean.csv",
+   "commit": "63b967e0f3983492e52f1975bd28f0713deb32ad",
+   "scripts_dirty": true,
+   "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "pyjpegls": "1.5.1",
+    "charls_via": "pyjpegls wheel",
+    "imagecodecs": "2026.8.16",
+    "libjxl_imagecodecs": "libjxl-0.12.0",
+    "torch": "2.13.0+cu126",
+    "compressai": "1.2.6",
+    "torch_threads": 4,
+    "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]"
+   },
+   "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "4"
+   },
+   "start": "2026-10-24T00:09:02",
+   "end": "2026-10-24T00:20:13",
+   "wall_s": 670.7,
+   "rows_written": 960,
+   "images": 24,
+   "variants": [
+    "mjls",
+    "best"
+   ],
+   "base_codec": "compressai:mbt2018-mean:mse",
+   "params": "2,4,6,8",
+   "shape": "t5",
+   "shape_taus": [
+    40,
+    13,
+    4,
+    1,
+    0
+   ],
+   "via": "scripts/g1/recon/classical_ladder_taus.py",
+   "base_memo": "encode/decode memoized per (image, param) across the shapes of one process: base_s of a memoized pair is ~0"
+  }
+ ]
+}

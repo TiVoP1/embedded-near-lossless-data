@@ -1,0 +1,56 @@
+{
+ "script": "scripts/g1/recon/classical_ladder.py",
+ "csv": "kodak_simulcast_jls_nested.csv",
+ "taus": [
+  67,
+  40,
+  22,
+  13,
+  7,
+  1
+ ],
+ "runs": [
+  {
+   "command": "python scripts/g1/recon/classical_ladder.py --images data/kodak --dataset kodak --sim-only --out benchmarks/results/g1/recon/kodak_simulcast_jls_nested.csv",
+   "commit": "ba885cba014bd36686619366e8c64822cd712c98",
+   "scripts_dirty": true,
+   "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "pyjpegls": "1.5.1",
+    "charls_via": "pyjpegls wheel",
+    "imagecodecs": "2026.8.16",
+    "libjxl_imagecodecs": "libjxl-0.12.0",
+    "torch": "2.13.0+cu126",
+    "compressai": "1.2.6",
+    "torch_threads": 4,
+    "cjxl": "cjxl v0.11.1 794a5dc [AVX2,SSE4,SSE2]"
+   },
+   "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "4"
+   },
+   "start": "2026-10-23T23:54:56",
+   "end": "2026-10-23T23:55:07",
+   "wall_s": 11.4,
+   "rows_written": 144,
+   "images": 24,
+   "variants": [
+    "sim-jls"
+   ],
+   "base_codec": "",
+   "params": "",
+   "shape": "nested",
+   "shape_taus": [
+    67,
+    40,
+    22,
+    13,
+    7,
+    1
+   ],
+   "via": "scripts/g1/recon/classical_ladder_taus.py",
+   "base_memo": "encode/decode memoized per (image, param) across the shapes of one process: base_s of a memoized pair is ~0"
+  }
+ ]
+}

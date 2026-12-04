@@ -1,0 +1,43 @@
+{
+ "script": "scripts/g1/recon/dlpr_harness.py",
+ "commit": "b46df8b07d487031de00000ce1c41252598c5d9e",
+ "date": "2026-10-25T21:24:49.899282",
+ "command": "scripts/g1/recon/dlpr_harness.py --images data/kodak --threads 4 --workdir ~/recon-dlpr/work-ll --out benchmarks/results/g1/recon/kodak_dlpr_ll_harness.csv --no-perceptual --dlpr-root ~/recon-dlpr/Deep-Lossy-Plus-Residual-Coding/DLPR_ll --ckpt ~/recon-dlpr/Deep-Lossy-Plus-Residual-Coding/DLPR_ll/ckp_ll/ckp.tar --taus 0 --guard-log ",
+ "python": "3.12.14",
+ "torch": "2.13.0+cu126",
+ "threads": 4,
+ "device": "cpu",
+ "dlpr_repo": "https://github.com/BYchao100/Deep-Lossy-Plus-Residual-Coding",
+ "dlpr_commit": "fb6a9d9d4be55b0fc11afea3b406ddebd67f41e3",
+ "dlpr_ckpt": "~/recon-dlpr/Deep-Lossy-Plus-Residual-Coding/DLPR_ll/ckp_ll/ckp.tar",
+ "dlpr_ckpt_sha256": "7bf7c69fcc4c7f6d8c7e0d111b284e3ed061097a95b78de6db00e1ad07053179",
+ "dlpr_ckpt_source": "the README's Google Drive folder 1NcZ2_bem3uMnBSKtaurg1riKxdbvXrJe / ckp_ll / ckp.tar (the lossless model; sha256 in dlpr_ckpt_sha256)",
+ "dlpr_ckpt_keys": [],
+ "dlpr_licence": "no LICENSE file in the repository (all rights reserved by default); research evaluation only, code and weights not redistributed",
+ "deviations_from_authors": [
+  "CPU (torch.device('cpu')) instead of their hard-coded cuda",
+  "torch 2.13 / compressai 1.2.6 / timm 0.5.4 / torchac 0.9.3 instead of torch 1.11 / compressai 1.2.0",
+  "torch.load(weights_only=True)",
+  "compress()/decompress() imported unchanged from their encode.py/decode.py; decode reads our container",
+  "model loader: DLPR_ll's LosslessCompressor(192) with ckp_ll (CPU)"
+ ],
+ "notes": "lossless model: tau = 0 only (tau_cond 0), the residual coded losslessly; dlpr_harness.py's model loader replaced by dlpr_harness_ll.load_dlpr_ll, everything else unchanged",
+ "compressai": "1.2.6",
+ "torchac": "n/a (module 'torchac' has no attribute '__version__')",
+ "timm": "0.5.4",
+ "numpy": "2.5.2",
+ "PIL": "12.3.0",
+ "wall_s": 3364.3,
+ "runs": [
+  {
+   "date": "2026-10-25T21:24:49.899282",
+   "commit": "b46df8b07d487031de00000ce1c41252598c5d9e",
+   "command": "scripts/g1/recon/dlpr_harness.py --images data/kodak --threads 4 --workdir ~/recon-dlpr/work-ll --out benchmarks/results/g1/recon/kodak_dlpr_ll_harness.csv --no-perceptual --dlpr-root ~/recon-dlpr/Deep-Lossy-Plus-Residual-Coding/DLPR_ll --ckpt ~/recon-dlpr/Deep-Lossy-Plus-Residual-Coding/DLPR_ll/ckp_ll/ckp.tar --taus 0 --guard-log ",
+   "wall_s": 3364.3,
+   "threads": 4,
+   "device": "cpu"
+  }
+ ],
+ "wrapper": "scripts/g1/recon/dlpr_harness_ll.py",
+ "dlpr_system": "DLPR_ll: the released LOSSLESS system (ll_model_eval.LosslessCompressor(192)), tau = 0"
+}
